@@ -36,6 +36,7 @@ Hi! I am Qianchi Zhang, a second-year PhD student at the **School of Artificial 
 </style>
 <div class="news-scroll compact-section">
 <ul>
+<li><em>2026.12</em>: 🎉🎉 Two papers have been accepted to <a href="https://aaai.org/conference/aaai/aaai-27/" style="color:#3a6ea5; text-decoration: underline;">AAAI 2027</a>!</li>
 <li><em>2026.10</em>: 🚀🚀 Excited to share our new preprint, <a href="https://arxiv.org/pdf/2610.35142v1" style="color:#3a6ea5; text-decoration: underline;">CalibraRL</a>!</li>
 <li><em>2026.10</em>: 🎉🎉 Honored to receive the National Scholarship for PhD Students (top 2%)!</li>
 <li><em>2026.04</em>: 🎉🎉 My first-author paper has been accepted to <a href="https://2026.aclweb.org/" style="color:#3a6ea5; text-decoration: underline;">ACL 2026 Main</a>!</li>
@@ -46,13 +47,236 @@ Hi! I am Qianchi Zhang, a second-year PhD student at the **School of Artificial 
 
 <span class="anchor" id="publications"></span>
 
+
+<span class="anchor" id="publications"></span>
+
 # 📝 Selected Publications
 
 <sup>**\***</sup> Equal Contribution; <sup>**†**</sup> Corresponding Author; AR=Acceptance Rate
 
+<style>
+#selected-publication-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+  margin: 0.6rem 0 0.9rem;
+}
+
+#selected-publication-filters button,
+#selected-publication-filters select {
+  padding: 0.25em 0.65em;
+  border: 1px solid #999;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.9em;
+}
+
+#selected-publication-filters button {
+  cursor: pointer;
+}
+
+#selected-publication-filters button[aria-pressed="true"] {
+  border-color: #3a6ea5;
+  background: #3a6ea5;
+  color: #fff;
+}
+
+#selected-publication-filters select option {
+  background: Canvas;
+  color: CanvasText;
+}
+
+#selected-publication-filters :focus-visible {
+  outline: 2px solid #3a6ea5;
+  outline-offset: 2px;
+}
+
+#selected-publication-filters[hidden],
+#selected-publication-topics[hidden],
+#selected-publications-list > ul[hidden] {
+  display: none !important;
+}
+
+#selected-publication-status:not([data-no-matches]) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+</style>
+
+<div id="selected-publication-filters" role="group" aria-label="Filter selected publications" hidden>
+  <button type="button" data-filter="all" aria-pressed="true" aria-controls="selected-publications-list">All</button>
+  <button type="button" data-filter="first-author" aria-pressed="false" aria-controls="selected-publications-list">First Author</button>
+  <button type="button" data-filter="topic" aria-pressed="false" aria-controls="selected-publications-list selected-publication-topics">By Topic</button>
+  <select id="selected-publication-topics" aria-label="Publication topic" aria-controls="selected-publications-list" hidden>
+    <option value="">All topics</option>
+  </select>
+</div>
+
+<div id="selected-publication-status" role="status"></div>
+
+<!--
+Sort by year (newest first), then by data-ccf-rank (A, B, C, unranked), then by venue date (newest first).
+Use YYYY-MM-DD for data-sort-date. Set data-first-author to true for first or co-first author.
+Separate topic labels with |.
+-->
+<div id="selected-publications-list">
+
+
+<!-- Replacing Parameters with Preferences -->
+<ul data-sort-date="2027-02-16" data-ccf-rank="A" data-first-author="false" data-topics="Federated Alignment | Vision-Language Models" style="padding-left:22px; margin-bottom:20px;">
+  <li style="padding-left:2px;">
+    <!-- Title -->
+    <span style="color:#3a6ea5; font-weight:bold;">
+      Replacing Parameters with Preferences: Federated Alignment of Heterogeneous Vision-Language Models.
+    </span>
+    <!-- Authors -->
+    <div
+      class="fs-14 lh-15"
+      style="
+        margin-top:8px;
+        display:flex;
+        align-items:center;
+      "
+    >
+      <i
+        class="fa fa-user"
+        title="Authors"
+        style="
+          width:16px;
+          margin-right:4px;
+          color:#666;
+          text-align:center;
+          flex-shrink:0;
+        "
+      ></i>
+      <span>
+        Shule Lu,
+        Hainan Zhang,
+        Yujing Wang,
+        <strong><u>Qianchi Zhang</u></strong>,
+        Xiaoshan Yang,
+        Hongwei Zheng,
+        Yongxin Tong,
+        and Zhiming Zheng.
+      </span>
+    </div>
+    <!-- Venue -->
+    <div
+      class="fs-14 lh-15"
+      style="
+        margin-top:3px;
+        display:flex;
+        align-items:center;
+      "
+    >
+      <i
+        class="fa fa-bank"
+        title="Venue"
+        style="
+          width:16px;
+          margin-right:4px;
+          color:#666;
+          text-align:center;
+          flex-shrink:0;
+        "
+      ></i>
+      <span>
+        <span>
+          The 41st Annual AAAI Conference on Artificial Intelligence.
+        </span>
+        <span style="color:#C62828; font-weight:600;">
+          (AAAI 2027, CCF A) ｜ AR=13.2%
+        </span>
+      </span>
+    </div>
+  </li>
+</ul>
+
+
+
+<!-- Exact Structural Control -->
+<ul data-sort-date="2027-02-16" data-ccf-rank="A" data-first-author="false" data-topics="3D Asset Generation | Multi-Modal Conditioning" style="padding-left:22px; margin-bottom:20px;">
+  <li style="padding-left:2px;">
+    <!-- Title -->
+    <span style="color:#3a6ea5; font-weight:bold;">
+      Exact Structural Control in 3D Asset Generation via Multi-Modal Conditioning and Edge-Enhanced Optimization.
+    </span>
+    <!-- Authors -->
+    <div
+      class="fs-14 lh-15"
+      style="
+        margin-top:8px;
+        display:flex;
+        align-items:center;
+      "
+    >
+      <i
+        class="fa fa-user"
+        title="Authors"
+        style="
+          width:16px;
+          margin-right:4px;
+          color:#666;
+          text-align:center;
+          flex-shrink:0;
+        "
+      ></i>
+      <span>
+        Heliang Mao,
+        Yu Qiu,
+        <strong><u>Qianchi Zhang</u></strong>,
+        Hainan Zhang,
+        Sijia Wen,
+        and Zhiming Zheng.
+      </span>
+    </div>
+    <!-- Venue -->
+    <div
+      class="fs-14 lh-15"
+      style="
+        margin-top:3px;
+        display:flex;
+        align-items:center;
+      "
+    >
+      <i
+        class="fa fa-bank"
+        title="Venue"
+        style="
+          width:16px;
+          margin-right:4px;
+          color:#666;
+          text-align:center;
+          flex-shrink:0;
+        "
+      ></i>
+      <span>
+        <span>
+          The 41st Annual AAAI Conference on Artificial Intelligence.
+        </span>
+        <span style="color:#C62828; font-weight:600;">
+          (AAAI 2027, CCF A) ｜ AR=13.2%
+        </span>
+      </span>
+    </div>
+  </li>
+</ul>
+
+
+
+
 
 <!-- Stable-RAG -->
-<ul style="padding-left:22px; margin-bottom:20px;">
+<ul data-sort-date="2026-07-05" data-ccf-rank="A" data-first-author="true" data-topics="Retrieval-Augmented Generation | LLM Hallucinations" style="padding-left:22px; margin-bottom:20px;">
   <li style="padding-left:2px;">
     <!-- Title -->
     <a
@@ -128,7 +352,7 @@ Hi! I am Qianchi Zhang, a second-year PhD student at the **School of Artificial 
 
 
 <!-- CompSelect -->
-<ul style="padding-left:22px; margin-bottom:20px;">
+<ul data-sort-date="2026-06-29" data-ccf-rank="A" data-first-author="true" data-topics="Retrieval-Augmented Generation | LLM Reasoning" style="padding-left:22px; margin-bottom:20px;">
   <li style="padding-left:2px;">
     <!-- Title -->
     <a
@@ -301,7 +525,7 @@ Hi! I am Qianchi Zhang, a second-year PhD student at the **School of Artificial 
 
 
 <!-- AdaComp -->
-<ul style="padding-left:22px; margin-bottom:20px;">
+<ul data-sort-date="2026-07-17" data-ccf-rank="C" data-first-author="true" data-topics="Retrieval-Augmented Generation | Context Compression" style="padding-left:22px; margin-bottom:20px;">
   <li style="padding-left:2px;">
     <!-- Title -->
     <a
@@ -374,6 +598,74 @@ Hi! I am Qianchi Zhang, a second-year PhD student at the **School of Artificial 
     </div>
   </li>
 </ul>
+</div>
+
+<script>
+(() => {
+  const list = document.getElementById('selected-publications-list');
+  const filters = document.getElementById('selected-publication-filters');
+  const topicSelect = document.getElementById('selected-publication-topics');
+  const status = document.getElementById('selected-publication-status');
+  const buttons = filters.querySelectorAll('button[data-filter]');
+  const ccfOrder = new Map([['A', 0], ['B', 1], ['C', 2]]);
+  const publications = Array.from(list.querySelectorAll(':scope > ul'), (entry) => ({
+    entry,
+    date: entry.dataset.sortDate || '',
+    rank: ccfOrder.get(entry.dataset.ccfRank) ?? ccfOrder.size,
+    firstAuthor: entry.dataset.firstAuthor === 'true',
+    topics: (entry.dataset.topics || '').split('|').map((topic) => topic.trim()).filter(Boolean)
+  }));
+  let activeFilter = 'all';
+
+  publications.sort((a, b) =>
+    b.date.slice(0, 4).localeCompare(a.date.slice(0, 4)) ||
+    a.rank - b.rank ||
+    b.date.localeCompare(a.date)
+  );
+  for (const { entry } of publications) list.appendChild(entry);
+
+  const topics = [...new Set(publications.flatMap((publication) => publication.topics))];
+  topics.sort((a, b) => a.localeCompare(b, 'en'));
+  for (const topic of topics) topicSelect.add(new Option(topic, topic));
+
+  function applyFilter(announce = true) {
+    const selectedTopic = topicSelect.value;
+    let visibleCount = 0;
+
+    for (const { entry, firstAuthor, topics } of publications) {
+      const authorMatches = activeFilter !== 'first-author' || firstAuthor;
+      const topicMatches = activeFilter !== 'topic' || !selectedTopic || topics.includes(selectedTopic);
+      const matches = authorMatches && topicMatches;
+      entry.hidden = !matches;
+      if (matches) visibleCount += 1;
+    }
+
+    status.toggleAttribute('data-no-matches', visibleCount === 0);
+    if (visibleCount === 0) {
+      status.textContent = 'No publications match this filter.';
+    } else if (announce) {
+      status.textContent = `Showing ${visibleCount} of ${publications.length} publications.`;
+    }
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      activeFilter = button.dataset.filter;
+      for (const control of buttons) control.setAttribute('aria-pressed', String(control === button));
+
+      const byTopic = activeFilter === 'topic';
+      topicSelect.hidden = !byTopic;
+      if (!byTopic) topicSelect.value = '';
+      applyFilter();
+      if (byTopic) topicSelect.focus();
+    });
+  }
+
+  topicSelect.addEventListener('change', () => applyFilter());
+  applyFilter(false);
+  filters.hidden = false;
+})();
+</script>
 
 <span class="anchor" id="preprints"></span>
 
@@ -422,217 +714,9 @@ Hi! I am Qianchi Zhang, a second-year PhD student at the **School of Artificial 
         and Zhiming Zheng.
       </span>
     </div>
-    <!-- Venue -->
-    <!-- <div
-      class="fs-14 lh-15"
-      style="
-        margin-top:3px;
-        display:flex;
-        align-items:center;
-      "
-    >
-      <i
-        class="fa fa-bank"
-        title="Venue"
-        style="
-          width:16px;
-          margin-right:4px;
-          color:#666;
-          text-align:center;
-          flex-shrink:0;
-        "
-      ></i>
-      <span>
-        <span>
-          The 19th International Conference on Knowledge Science, Engineering and Management.
-        </span>
-        <span style="color:#C62828; font-weight:600;">
-          (KSEM 2026, CCF C)
-        </span>
-      </span>
-    </div> -->
-    <!-- Resources -->
-    <!-- <div
-      class="fs-14 lh-15"
-      style="
-        margin-top:5px;
-        display:flex;
-        align-items:center;
-        flex-wrap:wrap;
-        column-gap:6px;
-        row-gap:4px;
-      "
-    > -->
-      <!-- <i
-        class="fa fa-link"
-        title="Resources"
-        style="
-          width:16px;
-          margin-right:4px;
-          color:#666;
-          text-align:center;
-          flex-shrink:0;
-        "
-      ></i>
-      PDF
-      <a
-        href="https://arxiv.org/pdf/2409.01579"
-        target="_blank"
-        style="
-          display:inline-flex;
-          align-items:center;
-          height:18px;
-          padding:0 6px;
-          box-sizing:border-box;
-          border:1px solid #C62828;
-          border-radius:4px;
-          background-color:#C62828;
-          color:#ffffff;
-          text-decoration:none;
-          font-size:11px;
-          line-height:18px;
-          font-weight:600;
-        "
-      >
-        <i
-          class="fa fa-file-pdf-o"
-          style="
-            margin-right:4px;
-            font-size:11px;
-          "
-        ></i>
-        PDF
-      </a>
-    </div> -->
-
   </li>
 </ul>
 
-
-<!--  -->
-<ul style="padding-left:22px; margin-bottom:20px;">
-  <li style="padding-left:2px;">
-    <!-- Title -->
-    <a
-      href=""
-      target="_blank"
-      style="
-        text-decoration:none;
-        color:#3a6ea5;
-        font-weight:bold;
-      "
-    >
-     Replacing Parameters with Preferences: Federated Alignment of Heterogeneous Vision-Language Models.
-    </a>
-    <!-- Authors -->
-    <div
-      class="fs-14 lh-15"
-      style="
-        margin-top:8px;
-        display:flex;
-        align-items:center;
-      "
-    >
-      <i
-        class="fa fa-user"
-        title="Authors"
-        style="
-          width:16px;
-          margin-right:4px;
-          color:#666;
-          text-align:center;
-          flex-shrink:0;
-        "
-      ></i>
-      <span>
-      Shule Lu, Hainan Zhang, Yujing Wang, <strong><u>Qianchi Zhang</u></strong>, Xiaoshan Yang, Hongwei Zheng, Yongxin Tong, and Zhiming Zheng.
-      </span>
-    </div>
-    <!-- Venue -->
-    <!-- <div
-      class="fs-14 lh-15"
-      style="
-        margin-top:3px;
-        display:flex;
-        align-items:center;
-      "
-    >
-      <i
-        class="fa fa-bank"
-        title="Venue"
-        style="
-          width:16px;
-          margin-right:4px;
-          color:#666;
-          text-align:center;
-          flex-shrink:0;
-        "
-      ></i>
-      <span>
-        <span>
-          The 19th International Conference on Knowledge Science, Engineering and Management.
-        </span>
-        <span style="color:#C62828; font-weight:600;">
-          (KSEM 2026, CCF C)
-        </span>
-      </span>
-    </div> -->
-    <!-- Resources -->
-    <!-- <div
-      class="fs-14 lh-15"
-      style="
-        margin-top:5px;
-        display:flex;
-        align-items:center;
-        flex-wrap:wrap;
-        column-gap:6px;
-        row-gap:4px;
-      "
-    > -->
-      <!-- <i
-        class="fa fa-link"
-        title="Resources"
-        style="
-          width:16px;
-          margin-right:4px;
-          color:#666;
-          text-align:center;
-          flex-shrink:0;
-        "
-      ></i>
-      PDF
-      <a
-        href="https://arxiv.org/pdf/2409.01579"
-        target="_blank"
-        style="
-          display:inline-flex;
-          align-items:center;
-          height:18px;
-          padding:0 6px;
-          box-sizing:border-box;
-          border:1px solid #C62828;
-          border-radius:4px;
-          background-color:#C62828;
-          color:#ffffff;
-          text-decoration:none;
-          font-size:11px;
-          line-height:18px;
-          font-weight:600;
-        "
-      >
-        <i
-          class="fa fa-file-pdf-o"
-          style="
-            margin-right:4px;
-            font-size:11px;
-          "
-        ></i>
-        PDF
-      </a>
-    </div> -->
-
-  </li>
-</ul>
 
 <span class="anchor" id="awards"></span>
 
