@@ -160,7 +160,7 @@ Separate topic labels with |.
       ></i>
       <span>
         Shule Lu,
-        Hainan Zhang,
+        Hainan Zhang<sup>†</sup>,
         Yujing Wang,
         <strong><u>Qianchi Zhang</u></strong>,
         Xiaoshan Yang,
@@ -235,7 +235,7 @@ Separate topic labels with |.
         Yu Qiu,
         <strong><u>Qianchi Zhang</u></strong>,
         Hainan Zhang,
-        Sijia Wen,
+        Sijia Wen<sup>†</sup>,
         and Zhiming Zheng.
       </span>
     </div>
